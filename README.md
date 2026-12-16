@@ -26,7 +26,7 @@ Install Termux from a trusted source such as F-Droid or the official Termux GitH
 ```bash
 pkg update -y && pkg upgrade -y
 pkg install -y git
-git clone https://github.com/YOUR-USERNAME/bcf79-termux-theme.git
+git clone https://github.com/bcf79/bcf79-termux-theme.git
 cd bcf79-termux-theme
 chmod +x setup.sh bcf79.sh uninstall.sh
 bash setup.sh
